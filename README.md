@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tapan Patra</h1>
-<h3 align="center">Automation | DevOps QA | Testing | Leadership | Exploring AI in Testing </h3>
+<h3 align="center">Automation | DevOps QA | Testing | Leadership | Exploring AI </h3>
 
 <p align="center">
   <a href="www.linkedin.com/in/tapan-kumar-patra-4b115824" target="_blank">
@@ -27,10 +27,6 @@
 - **DevOps:** Azure DevOps, GitHub Actions, Docker (basics), CI/CD
 - **Tools:** Visual Studio, VS Code, JMeter, SQL Server
 
----
-
-### 📘 Current Projects
-- **Automation AI Playground** – It is designed as a long-term personal automation lab for web scraping, Excel automation, REST API calls, log parsing, file searching, email sending, reminders, and system tasks.
 ---
 
 ### 📈 GitHub Stats
